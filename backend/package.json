@@ -1,0 +1,34 @@
+{
+  "name": "the-friends-store-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API for The Friends Store (Express + MongoDB)",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "seed": "node utils/seed.js",
+    "seed:force": "node utils/seed.js --force",
+    "create-admin": "node utils/createAdmin.js"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cloudinary": "^2.5.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-validator": "^7.2.1",
+    "google-auth-library": "^10.9.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.3",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.0",
+    "slugify": "^1.6.6"
+  }
+}
