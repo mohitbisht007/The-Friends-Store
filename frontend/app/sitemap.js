@@ -4,8 +4,9 @@ const BASE_URL = 'https://thefriendsstore.in';
 export default function sitemap() {
   const pages = [
     '',
-    '/about',
     '/shop',
+    '/about',
+    '/contact',
   ];
 
   return pages.map((page) => ({
