@@ -7,10 +7,11 @@ import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import ProductImage from '@/components/ui/ProductImage';
 
 const DEFAULT_SLIDE = {
-  eyebrow: 'CHRISTMAS & NEW YEAR COLLECTION',
-  title: 'Christmas & New Year Gifts',
+  eyebrow: 'THOUGHTFUL GIFTING, MADE PERSONAL',
+  title: 'Gift Hampers & Personalised Gifts',
   highlight: 'Made Special.',
-  description: 'Discover thoughtfully curated Christmas hampers, New Year gifts and personalised gift boxes in Delhi NCR. Make every celebration memorable with The Friends Store.',
+  description:
+    'Discover thoughtfully curated gift hampers, personalised gifts and corporate gifting options in Delhi NCR. Make every occasion memorable with The Friends Store.',
   desktopImage: '/images/hero.jpg',
   mobileImage: '',
   primaryButtonText: 'Shop Now',

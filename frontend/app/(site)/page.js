@@ -1,16 +1,24 @@
 export const metadata = {
-  title: 'Christmas & New Year Gift Hampers in Delhi NCR | The Friends Store',
+  title: 'Gift Hampers in Delhi NCR',
   description:
-    'Shop beautifully curated Christmas and New Year gift hampers in Delhi NCR. Discover personalised gifts, customised hampers and thoughtful festive surprises from The Friends Store.',
+    'Discover beautifully curated gift hampers in Delhi NCR by The Friends Store. Shop personalised gifts, customised hampers, birthday gifts and corporate gifting options.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: 'Christmas & New Year Gift Hampers in Delhi NCR | The Friends Store',
+    title: 'Gift Hampers in Delhi NCR | The Friends Store',
     description:
-      'Discover personalised gifts, customised hampers and festive gifting surprises across Delhi NCR.',
+      'Discover personalised gifts, customised hampers and thoughtful gifting options across Delhi NCR.',
     url: '/',
     type: 'website',
+    images: [
+      {
+        url: '/images/hero.jpg',
+        width: 941,
+        height: 745,
+        alt: 'The Friends Store gift hampers',
+      },
+    ],
   },
 };
 
