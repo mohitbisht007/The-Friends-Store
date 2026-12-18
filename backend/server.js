@@ -70,6 +70,7 @@ function createApp() {
   app.use('/api/users', require('./routes/userRoutes'));
   app.use('/api/admin', require('./routes/adminRoutes'));
   app.use('/api/settings', require('./routes/settingsRoutes'));
+  app.use('/api/instagram', require('./routes/instagramRoutes'));
 
   app.use(notFound);
   app.use(errorHandler);
